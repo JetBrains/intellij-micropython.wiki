@@ -2,7 +2,7 @@ _TODO_
 
 Supported devices:
 
-* BBC Micro:bit
+* [[BBC Micro:bit]]
 
 Work-in-progress devices:
 
