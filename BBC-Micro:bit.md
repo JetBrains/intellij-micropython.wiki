@@ -2,7 +2,7 @@
 
 The device should work out of the box. Just plug it in using USB and start using it in the MicroPython Support plugin.
 
-_TODO_
+Make sure to install the required Micro:bit development tools suggested by the MicroPython configuration dialog in the IDE settings. The plugin will install these tools onto your Python 3.5+ project interpreter (write access for installing libraries is required).
 
 
 ## Notes
@@ -18,3 +18,8 @@ _TODO_
 ## Maintainers
 
 * [@vlasovskikh](https://github.com/vlasovskikh)
+
+## See Also
+
+* [Official website](http://microbit.org)
+* [Wikipedia entry](https://en.wikipedia.org/wiki/Micro_Bit)
