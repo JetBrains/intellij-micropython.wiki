@@ -14,3 +14,7 @@ How to flash MicroPython to the device:
 ```
 python -m esptool --port <path-to-device> --baud 115200 write_flash --flash_size detect --flash_mode dio 0 <path-to-micropython-image>
 ```
+
+## Maintainers
+
+* [@vlasovskikh](https://github.com/vlasovskikh)
