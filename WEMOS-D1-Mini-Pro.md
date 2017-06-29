@@ -22,7 +22,7 @@ Currently supported features:
 	esptool.py --port /dev/tty.SLAB_USBtoUART --baud 115200 write_flash --flash_size=32m 0 --flash_mode=dio <path-to-micropython-image> 
 	```
 	
-* The only difference from [WEMOS d1 Mini](https://github.com/vlasovskikh/intellij-micropython/wiki/WEMOS-D1-mini) seems to be increased flash size (4MB -> 16MB).
+* The only difference from [WEMOS D1 Mini](https://github.com/vlasovskikh/intellij-micropython/wiki/WEMOS-D1-mini) seems to be increased flash size (4MB -> 16MB).
 
 ## Source Code
 
