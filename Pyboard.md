@@ -1,6 +1,6 @@
 ## Supported Boards
 
-see (https://github.com/micropython/micropython/wiki/Boards-Summary)
+see https://github.com/micropython/micropython/wiki/Boards-Summary
 
 ## Source Code
 
