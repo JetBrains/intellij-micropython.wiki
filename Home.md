@@ -8,3 +8,4 @@ Work-in-progress devices:
 
 * [[Wemos D1 mini]]
 * [[Wemos D1 mini Pro]]
+* [[Pyboard]]
