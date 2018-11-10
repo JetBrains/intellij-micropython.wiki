@@ -12,7 +12,7 @@ _TODO_
 ## Source Code
 
 * [MicroBitDeviceProvider](https://github.com/vlasovskikh/intellij-micropython/blob/master/src/main/kotlin/com/jetbrains/micropython/devices/MicroBitDeviceProvider.kt)
-* [Type hints](https://github.com/vlasovskikh/intellij-micropython/tree/master/typehints/microbit/latest)
+* [Type hints](https://github.com/vlasovskikh/intellij-micropython/tree/master/typehints/microbit)
 * [Scripts](https://github.com/vlasovskikh/intellij-micropython/tree/master/scripts)
 
 ## Maintainers
